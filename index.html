@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="newsifyLogo.png" type="image/x-icon">
+    <script>
+      if("serviceWorker" in navigator){
+        window.addEventListener("load", function(){
+          navigator.serviceWorker.register("sw.js")
+        })
+      }
+    </script>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/newsifyIcon-128x128.png">
+    <title>Newsify</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
